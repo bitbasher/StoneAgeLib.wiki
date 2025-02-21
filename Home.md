@@ -16,16 +16,16 @@ To use these scripts in an OpenSCAD script add this line:
 replacing "scriptname" with one of the names from the following list.
 
 # Index
-* [Color](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Color)
-* [Extrude](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Extrude)
-* [Shadow2D](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shadow2D)
-* [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
-* [Strings and lists](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Strings-and-lists)
-* [Subdivision Font](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Subdivision-Font)
-* [Texture](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Texture)
-* [Turtle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Turtle)
-* [Tangent Lines to a Circle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Tangent-Lines-to-a-Circle)
-* Shapes
+* [Color](https://github.com/bitbasher/StoneAgeLib/wiki/Color)
+* [Extrude](https://github.com/bitbasher/StoneAgeLib/wiki/Extrude)
+* [Shadow2D](https://github.com/bitbasher/StoneAgeLib/wiki/Shadow2D)
+* [Shapes](https://github.com/bitbasher/StoneAgeLib/wiki/Shapes)
+* [Smoothing](https://github.com/bitbasher/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
+* [Strings and lists](https://github.com/bitbasher/StoneAgeLib/wiki/Strings-and-lists)
+* [Subdivision Font](https://github.com/bitbasher/StoneAgeLib/wiki/Subdivision-Font)
+* [Texture](https://github.com/bitbasher/StoneAgeLib/wiki/Texture)
+* [Turtle](https://github.com/bitbasher/StoneAgeLib/wiki/Turtle)
+* [Tangent Lines to a Circle](https://github.com/bitbasher/StoneAgeLib/wiki/Tangent-Lines-to-a-Circle)
 
 I started with OpenSCAD in 2022 and it turns out to be the best design tool for me.
 My gratitude goes out to the OpenSCAD team for the effort they put in such a great tool.
