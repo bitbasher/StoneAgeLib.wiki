@@ -9,9 +9,7 @@ The outward fillet is to connect it to a flat surface.
 *   h = the height
 *   r = radius, default 1
 *   d = diameter, can be used instead of radius
-*   fillet = fillet for top and bottom.
-*       A positive value for a outward fillet 
-*       and a negative value for a inward fillet.
+*   fillet = fillet for top and bottom, positive for a outward fillet or negative for a inward fillet.
 *   fillet_top = fillet for the top, overrides 'fillet'.
 *   fillet_bottom = fillet for the bottom, overrides 'fillet'.
 
