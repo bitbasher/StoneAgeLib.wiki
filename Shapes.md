@@ -28,11 +28,11 @@ The lower part of the heart is a sine curve on its side.
 The upper part consists of two circle.
 
 Parameters:
-  size   : The overall width of the heart.
-  raise  : (T|f) Raise the area between the two top circles.
-  stretch: Make the lower part longer.
-  shift  : Offset the bottom tip sidewards.
-  points : Total number of points for the shape.
+* size   : The overall width of the heart.
+* raise  : (T|f) Raise the area between the two top circles.
+* stretch: Make the lower part longer.
+* shift  : Offset the bottom tip sidewards.
+* points : Total number of points for the shape.
 
 ### To do
 1. add a variable to make the tip at the bottom less pointy.
