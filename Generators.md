@@ -1,4 +1,6 @@
-## [Random Non Overlap](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Strings-and-lists#randomnonoverlapnareadist)(n,area,dist)
+## [Random Non Overlap](https://github.com/bitbasher/StoneAgeLib/wiki/Generators#randomnonoverlapnareadist)(n,area,dist)
+
+original wiki page [Random Non Overlap](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Strings-and-lists#randomnonoverlapnareadist)
 
 This function returns "number" of points inside a given "area" as a list.
 Each point is guaranteed to be at least "dist" units from any other.
