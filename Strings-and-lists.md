@@ -1,7 +1,11 @@
 # string_to_numbers(string)
-When the OpenSCAD Customizer is used and the user can enter a list of numbers, then the separator between the numbers can be spaces or comma's or something else or a combination of those.
-This function retrieves the numbers from that string. At this moment only positive whole integer numbers can be used.
-A list with numbers is returned.
+Returns a list of positive integers scanned from the input "string" disregarding all other characters.
+When no numbers are found an empty list is returned.
+
+Values for some preference settings are taken from the user as string of numbers with no restrictions on how the numbers are separated, if at all.
+This function retrieves numbers from such strings by looking for groups of consecutive digits (0-9) _only_.
+Specifically the dash, "-", and period, ".", are ignored so decimal fractions and negative numbers are not recognized.
+Likewise characters that normally separate elements in a list are ignored.
 # ShuffleList(list)
 The ShuffleList function returns a list with the elements of the input list randomly shuffled.
 # vector_add_2D(v)
