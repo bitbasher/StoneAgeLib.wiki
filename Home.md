@@ -18,6 +18,7 @@ replacing "scriptname" with one of the names from the following list.
 # Index
 * [Color](https://github.com/bitbasher/StoneAgeLib/wiki/Color)
 * [Extrude](https://github.com/bitbasher/StoneAgeLib/wiki/Extrude)
+* [Generators](https://github.com/bitbasher/StoneAgeLib/wiki/Generators)
 * [Shadow2D](https://github.com/bitbasher/StoneAgeLib/wiki/Shadow2D)
 * [Shapes](https://github.com/bitbasher/StoneAgeLib/wiki/Shapes)
 * [Smoothing](https://github.com/bitbasher/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
